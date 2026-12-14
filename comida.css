@@ -1,0 +1,1427 @@
+/* ========================================
+   1. VARIABLES GENERALES
+======================================== */
+
+:root {
+
+    --green: #526b50;
+    --green-dark: #354b37;
+    --green-light: #81947b;
+    --green-pale: #e8eee5;
+
+    --cream: #f8f5ef;
+    --white: #ffffff;
+    --gold: #c7a66a;
+
+    --text: #292724;
+    --muted: #77716a;
+    --border: #e7e0d7;
+
+    --serif: "Playfair Display", Georgia, serif;
+    --sans: "DM Sans", Arial, sans-serif;
+
+    --container: 1200px;
+
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+
+body {
+    font-family: var(--sans);
+    color: var(--text);
+    background: var(--cream);
+    line-height: 1.6;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+}
+
+
+.section-container {
+    width: min(var(--container), 88%);
+    margin-inline: auto;
+}
+
+
+em {
+    color: var(--green);
+    font-weight: 500;
+}
+
+
+.eyebrow {
+    color: var(--green-light);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+
+/* ========================================
+   2. BARRA SUPERIOR
+======================================== */
+
+.topbar {
+
+    height: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--green-dark);
+    color: var(--white);
+
+    padding: 0 15px;
+
+}
+
+
+.topbar p {
+
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-align: center;
+
+}
+
+
+
+/* ========================================
+   3. CABECERA Y MENÚ
+======================================== */
+
+.header {
+
+    min-height: 88px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 18px 6%;
+
+    background: var(--cream);
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+
+.logo {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+}
+
+
+.logo-icon {
+
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--green);
+    color: var(--white);
+
+    font-family: var(--serif);
+    font-size: 27px;
+
+}
+
+
+.logo-text {
+
+    display: flex;
+    flex-direction: column;
+
+    color: var(--green-dark);
+
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+}
+
+
+.logo-text strong {
+    color: var(--green);
+}
+
+
+.logo-text small {
+
+    color: var(--muted);
+
+    font-size: 8px;
+    letter-spacing: 1.5px;
+
+}
+
+
+.navbar {
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+}
+
+
+.navbar a {
+
+    color: var(--text);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    transition: color 0.25s ease;
+
+}
+
+
+.navbar a:hover,
+.navbar a.active {
+
+    color: var(--green);
+
+}
+
+
+.navbar a.active {
+
+    border-bottom: 2px solid var(--green-light);
+    padding-bottom: 5px;
+
+}
+
+
+.header-button {
+
+    padding: 12px 18px;
+
+    background: var(--green);
+    color: var(--white);
+
+    font-size: 10px;
+    font-weight: 600;
+
+    transition: background 0.25s ease;
+
+}
+
+
+.header-button:hover {
+    background: var(--green-dark);
+}
+
+
+
+/* ========================================
+   4. BOTONES
+======================================== */
+
+.button {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 14px 22px;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    transition: all 0.25s ease;
+
+}
+
+
+.button span {
+    font-size: 16px;
+}
+
+
+.button-light {
+
+    background: var(--cream);
+    color: var(--green-dark);
+
+}
+
+
+.button-light:hover {
+
+    background: var(--green);
+    color: var(--white);
+
+}
+
+
+.button-green {
+
+    background: var(--green);
+    color: var(--white);
+
+}
+
+
+.button-green:hover {
+
+    background: var(--green-dark);
+
+}
+
+
+
+/* ========================================
+   5. PORTADA
+======================================== */
+
+.food-hero {
+
+    min-height: 570px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            110deg,
+            #405b43,
+            #71836b
+        );
+
+}
+
+
+.food-hero-overlay {
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(35, 57, 39, 0.8),
+            rgba(35, 57, 39, 0.25)
+        );
+
+}
+
+
+.food-hero-content {
+
+    position: relative;
+    z-index: 2;
+
+    max-width: 650px;
+
+    padding: 80px 8%;
+
+    color: var(--white);
+
+}
+
+
+.food-hero-content h1 {
+
+    margin: 20px 0;
+
+    font-family: var(--serif);
+    font-size: clamp(45px, 6vw, 75px);
+
+    line-height: 1.1;
+    font-weight: 500;
+
+}
+
+
+.food-hero-content h1 em {
+    color: #d7dfca;
+}
+
+
+.food-hero-content p {
+
+    max-width: 480px;
+
+    margin-bottom: 30px;
+
+    color: rgba(255,255,255,0.88);
+
+    font-size: 14px;
+    line-height: 1.8;
+
+}
+
+
+.hero-location {
+
+    position: absolute;
+    right: 6%;
+    bottom: 30px;
+
+    color: var(--white);
+
+    font-size: 9px;
+    letter-spacing: 2px;
+
+}
+
+
+
+/* ========================================
+   6. INTRODUCCIÓN
+======================================== */
+
+.food-intro {
+
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+}
+
+
+.intro-label {
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 40px;
+
+    color: var(--muted);
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+}
+
+
+.section-number {
+    color: var(--green-light);
+}
+
+
+.food-intro-content {
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 80px;
+
+}
+
+
+.food-intro-content h2 {
+
+    font-family: var(--serif);
+    font-size: 48px;
+
+    color: var(--green-dark);
+
+    line-height: 1.2;
+    font-weight: 500;
+
+}
+
+
+.food-intro-text {
+
+    max-width: 520px;
+
+}
+
+
+.food-intro-text p {
+
+    margin-bottom: 18px;
+
+    color: var(--muted);
+
+    font-size: 14px;
+    line-height: 1.9;
+
+}
+
+
+
+/* ========================================
+   7. SECCIÓN RESTAURANTES
+======================================== */
+
+.restaurants-section {
+
+    padding: 90px 0 110px;
+
+    background: #f0f1eb;
+
+}
+
+
+.section-heading {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+    gap: 40px;
+
+    margin-bottom: 35px;
+
+}
+
+
+.section-heading h2 {
+
+    margin-top: 12px;
+
+    color: var(--green-dark);
+
+    font-family: var(--serif);
+    font-size: clamp(30px, 4vw, 45px);
+
+    font-weight: 500;
+
+}
+
+
+.heading-description {
+
+    max-width: 380px;
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+}
+
+
+
+/* ========================================
+   8. CATEGORÍAS
+======================================== */
+
+.food-categories {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.category {
+
+    padding: 10px 20px;
+
+    border: 1px solid var(--border);
+    border-radius: 30px;
+
+    background: var(--white);
+
+    color: var(--muted);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+
+}
+
+
+.category:hover,
+.category.active {
+
+    background: var(--green);
+    border-color: var(--green);
+
+    color: var(--white);
+
+}
+
+
+
+/* ========================================
+   9. DISTRIBUCIÓN MAPA + RESTAURANTES
+======================================== */
+
+.restaurant-layout {
+
+    display: grid;
+
+    grid-template-columns: 0.9fr 1.1fr;
+
+    gap: 30px;
+
+    align-items: start;
+
+}
+
+
+
+/* MAPA */
+
+.map-column {
+
+    position: sticky;
+    top: 25px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    padding: 22px;
+
+}
+
+
+.map-heading {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 18px;
+
+}
+
+
+.map-label {
+
+    color: var(--green-light);
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.map-heading h3 {
+
+    margin-top: 4px;
+
+    color: var(--green-dark);
+
+    font-family: var(--serif);
+    font-size: 27px;
+
+}
+
+
+.map-icon {
+
+    color: var(--green);
+
+    font-size: 27px;
+
+}
+
+
+.map-container {
+
+    width: 100%;
+    height: 490px;
+
+    overflow: hidden;
+
+    background: var(--green-pale);
+
+}
+
+
+.map-container iframe {
+
+    width: 100%;
+    height: 100%;
+
+    border: 0;
+
+}
+
+
+.map-footer {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+
+    padding-top: 18px;
+
+    color: var(--muted);
+
+    font-size: 10px;
+
+}
+
+
+.map-footer a {
+
+    color: var(--green);
+    font-weight: 700;
+
+}
+
+
+.map-footer a:hover {
+    color: var(--green-dark);
+}
+
+
+.map-note {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 20px;
+    padding: 15px;
+
+    background: var(--green-pale);
+
+}
+
+
+.note-icon {
+
+    width: 23px;
+    height: 23px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: var(--green);
+    color: var(--white);
+
+    font-size: 12px;
+
+}
+
+
+.map-note p {
+
+    color: var(--green-dark);
+
+    font-size: 10px;
+
+}
+
+
+
+/* ========================================
+   10. LISTADO DE RESTAURANTES
+======================================== */
+
+.restaurant-list {
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+}
+
+
+.restaurant-card {
+
+    padding: 24px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease;
+
+}
+
+
+.restaurant-card:hover {
+
+    transform: translateY(-3px);
+
+    border-color: var(--green-light);
+
+}
+
+
+.restaurant-card-top {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 12px;
+
+}
+
+
+.restaurant-category {
+
+    color: var(--green-light);
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.restaurant-number {
+
+    color: #c7d1c1;
+
+    font-family: var(--serif);
+    font-size: 23px;
+
+}
+
+
+.restaurant-card h3 {
+
+    margin-bottom: 10px;
+
+    color: var(--green-dark);
+
+    font-family: var(--serif);
+    font-size: 25px;
+
+    font-weight: 600;
+
+}
+
+
+.restaurant-description {
+
+    margin-bottom: 20px;
+
+    color: var(--muted);
+
+    font-size: 12px;
+    line-height: 1.8;
+
+}
+
+
+.restaurant-details {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    padding-bottom: 16px;
+
+    border-bottom: 1px solid var(--border);
+
+    color: var(--muted);
+
+    font-size: 10px;
+
+}
+
+
+.restaurant-type {
+
+    padding: 5px 10px;
+
+    background: var(--green-pale);
+
+    color: var(--green-dark);
+
+    font-size: 9px;
+    font-weight: 600;
+
+}
+
+
+.restaurant-link {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-top: 15px;
+
+    color: var(--green);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    transition: color 0.25s ease;
+
+}
+
+
+.restaurant-link:hover {
+    color: var(--green-dark);
+}
+
+
+.restaurant-link span {
+    font-size: 16px;
+}
+
+
+
+/* ========================================
+   11. MÁS RESTAURANTES
+======================================== */
+
+.more-restaurants {
+
+    padding: 25px;
+
+    border: 1px dashed #b6c3b0;
+
+    text-align: center;
+
+}
+
+
+.more-restaurants span {
+
+    color: var(--green-light);
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+}
+
+
+.more-restaurants p {
+
+    margin-top: 10px;
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+}
+
+
+
+/* ========================================
+   12. GASTRONOMÍA TÍPICA
+======================================== */
+
+.typical-food {
+
+    padding: 100px 0;
+
+    background: var(--cream);
+
+}
+
+
+.typical-food-heading {
+
+    max-width: 700px;
+
+    margin: 0 auto 50px;
+
+    text-align: center;
+
+}
+
+
+.typical-food-heading h2 {
+
+    margin: 18px 0;
+
+    color: var(--green-dark);
+
+    font-family: var(--serif);
+    font-size: clamp(35px, 5vw, 50px);
+
+    font-weight: 500;
+    line-height: 1.2;
+
+}
+
+
+.typical-food-heading p {
+
+    max-width: 550px;
+
+    margin: auto;
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+}
+
+
+.typical-food-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+
+}
+
+
+.typical-card {
+
+    min-height: 230px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 30px;
+
+    background: var(--green-pale);
+
+    border-bottom: 3px solid var(--green-light);
+
+    transition: transform 0.25s ease;
+
+}
+
+
+.typical-card:hover {
+    transform: translateY(-5px);
+}
+
+
+.typical-card span {
+
+    color: var(--green-light);
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.typical-card h3 {
+
+    margin: 16px 0 10px;
+
+    color: var(--green-dark);
+
+    font-family: var(--serif);
+    font-size: 26px;
+
+    font-weight: 600;
+
+}
+
+
+.typical-card p {
+
+    color: var(--muted);
+
+    font-size: 12px;
+    line-height: 1.8;
+
+}
+
+
+
+/* ========================================
+   13. CIERRE
+======================================== */
+
+.food-final {
+
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    text-align: center;
+
+}
+
+
+.food-final h2 {
+
+    margin: 20px 0;
+
+    color: var(--green-dark);
+
+    font-family: var(--serif);
+    font-size: clamp(35px, 5vw, 48px);
+
+    font-weight: 500;
+    line-height: 1.2;
+
+}
+
+
+.food-final p {
+
+    max-width: 500px;
+
+    margin: 0 auto 25px;
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+}
+
+
+
+/* ========================================
+   14. FOOTER
+======================================== */
+
+.footer {
+
+    padding: 55px 7% 20px;
+
+    background: var(--green-dark);
+
+    color: var(--white);
+
+}
+
+
+.footer-top {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 30px;
+
+    padding-bottom: 35px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+
+}
+
+
+.footer-logo .logo-icon {
+
+    background: var(--green-light);
+    color: var(--white);
+
+}
+
+
+.footer-logo .logo-text {
+    color: var(--white);
+}
+
+
+.footer-logo .logo-text strong {
+    color: #d7dfca;
+}
+
+
+.footer-logo .logo-text small {
+    color: rgba(255,255,255,0.6);
+}
+
+
+.footer-top > p {
+
+    color: rgba(255,255,255,0.7);
+
+    font-family: var(--serif);
+    font-size: 17px;
+
+    line-height: 1.7;
+
+}
+
+
+.footer-links {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+    padding: 40px 0;
+
+}
+
+
+.footer-links > div {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 12px;
+
+}
+
+
+.footer-links h4 {
+
+    margin-bottom: 7px;
+
+    color: #d7dfca;
+
+    font-size: 9px;
+    letter-spacing: 1.5px;
+
+}
+
+
+.footer-links a {
+
+    color: rgba(255,255,255,0.7);
+
+    font-size: 11px;
+
+    transition: color 0.25s ease;
+
+}
+
+
+.footer-links a:hover {
+    color: var(--white);
+}
+
+
+.footer-bottom {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 22px 0;
+
+    border-top: 1px solid rgba(255,255,255,0.15);
+
+}
+
+
+.footer-bottom p,
+.footer-bottom span {
+
+    color: rgba(255,255,255,0.6);
+
+    font-size: 9px;
+
+}
+
+
+
+/* ========================================
+   15. TABLETS
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .navbar {
+        order: 3;
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 18px 25px;
+    }
+
+    .restaurant-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .map-column {
+        position: relative;
+        top: auto;
+    }
+
+    .map-container {
+        height: 350px;
+    }
+
+}
+
+
+
+/* ========================================
+   16. MÓVILES
+======================================== */
+
+@media (max-width: 650px) {
+
+    .topbar {
+        height: auto;
+        min-height: 30px;
+        padding: 8px 12px;
+    }
+
+    .topbar p {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .header {
+        padding: 18px 6%;
+    }
+
+    .logo-icon {
+        width: 39px;
+        height: 39px;
+        font-size: 23px;
+    }
+
+    .logo-text {
+        font-size: 13px;
+    }
+
+    .header-button {
+        padding: 10px 12px;
+    }
+
+    .navbar {
+        gap: 15px 20px;
+    }
+
+    .navbar a {
+        font-size: 10px;
+    }
+
+    .food-hero {
+        min-height: 520px;
+    }
+
+    .food-hero-content {
+        padding: 60px 7%;
+    }
+
+    .food-hero-content h1 {
+        font-size: 47px;
+    }
+
+    .food-intro {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .food-intro-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .food-intro-content h2 {
+        font-size: 40px;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .restaurants-section {
+        padding: 70px 0;
+    }
+
+    .map-container {
+        height: 300px;
+    }
+
+    .restaurant-card {
+        padding: 20px;
+    }
+
+    .typical-food {
+        padding: 70px 0;
+    }
+
+    .typical-food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .typical-card {
+        min-height: 190px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-links {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .footer-links {
+        grid-template-columns: 1fr;
+    }
+
+    .restaurant-details {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
