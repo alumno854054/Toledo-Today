@@ -1,0 +1,699 @@
+
+/* =====================================
+   TURISMO - TOLEDO TODAY
+===================================== */
+
+
+/* PORTADA */
+
+.turismo-hero {
+    position: relative;
+
+    min-height: 650px;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Toledo_Espa%C3%B1a.JPG?width=2200");
+
+    background-size: cover;
+    background-position: center 45%;
+
+    color: white;
+    overflow: hidden;
+}
+
+
+.turismo-hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(35, 21, 23, 0.88) 0%,
+        rgba(35, 21, 23, 0.62) 50%,
+        rgba(35, 21, 23, 0.10) 100%
+    );
+}
+
+
+.turismo-hero-content {
+    position: relative;
+    z-index: 1;
+
+    width: min(var(--container), 88%);
+    margin: 0 auto;
+
+    padding: 80px 0;
+}
+
+
+.turismo-hero h1 {
+    max-width: 760px;
+    margin: 24px 0;
+
+    font-family: var(--serif);
+    font-size: clamp(48px, 6.5vw, 82px);
+
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -2px;
+}
+
+
+.turismo-hero h1 em {
+    color: #e4c994;
+}
+
+
+.turismo-hero-content > p {
+    max-width: 470px;
+    margin-bottom: 32px;
+
+    color: rgba(255, 255, 255, 0.88);
+
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* MONUMENTOS */
+
+.turismo-monumentos {
+    padding-top: 105px;
+    padding-bottom: 110px;
+}
+
+
+.turismo-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr 1fr;
+
+    gap: 20px;
+}
+
+
+.turismo-card {
+    position: relative;
+
+    height: 370px;
+    overflow: hidden;
+
+    background: #ddd;
+}
+
+
+.turismo-card-main {
+    grid-row: span 2;
+    height: 760px;
+}
+
+
+.turismo-card img {
+    transition: transform 0.6s ease;
+}
+
+
+.turismo-card:hover img {
+    transform: scale(1.06);
+}
+
+
+.turismo-card-info {
+    position: absolute;
+
+    right: 22px;
+    bottom: 25px;
+    left: 22px;
+
+    color: white;
+}
+
+
+.turismo-card-info h3 {
+    max-width: 340px;
+    margin-bottom: 8px;
+
+    font-family: var(--serif);
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+
+.turismo-card-info p {
+    max-width: 320px;
+    padding-right: 12px;
+
+    color: rgba(255, 255, 255, 0.85);
+
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* RINCONES */
+
+.turismo-rincones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    min-height: 540px;
+
+    background: #eee6da;
+}
+
+
+.rincones-image {
+    min-height: 540px;
+    overflow: hidden;
+}
+
+
+.rincones-image img {
+    transition: transform 0.6s ease;
+}
+
+
+.rincones-image:hover img {
+    transform: scale(1.04);
+}
+
+
+.rincones-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    padding: 75px 12%;
+}
+
+
+.rincones-content h2 {
+    margin: 22px 0;
+
+    font-family: var(--serif);
+    font-size: clamp(37px, 4.4vw, 54px);
+
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+}
+
+
+.rincones-content > p {
+    max-width: 430px;
+    margin-bottom: 16px;
+
+    color: var(--muted);
+
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+.rincones-content .button {
+    margin-top: 18px;
+}
+
+
+/* LUGARES */
+
+.turismo-lugares {
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+
+.lugares-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 23px;
+}
+
+
+.lugar-card {
+    background: white;
+    border: 1px solid var(--border);
+
+    transition: transform 0.3s ease;
+}
+
+
+.lugar-card:hover {
+    transform: translateY(-5px);
+}
+
+
+.lugar-image {
+    height: 245px;
+    overflow: hidden;
+}
+
+
+.lugar-image img {
+    transition: transform 0.5s ease;
+}
+
+
+.lugar-card:hover img {
+    transform: scale(1.05);
+}
+
+
+.lugar-info {
+    padding: 25px 23px 27px;
+}
+
+
+.lugar-info h3 {
+    margin: 13px 0;
+
+    font-family: var(--serif);
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+
+.lugar-info p {
+    color: var(--muted);
+
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* RUTAS */
+
+.turismo-rutas {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+
+    gap: 80px;
+
+    padding: 105px 8%;
+
+    background: var(--burgundy-dark);
+    color: white;
+}
+
+
+.rutas-content .eyebrow {
+    color: #e4c994;
+}
+
+
+.rutas-content h2 {
+    margin: 22px 0;
+
+    font-family: var(--serif);
+    font-size: clamp(37px, 4.4vw, 54px);
+
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+
+.rutas-content h2 em {
+    color: #e4c994;
+}
+
+
+.rutas-content > p {
+    max-width: 400px;
+
+    color: rgba(255, 255, 255, 0.72);
+
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+.rutas-list {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.ruta-item {
+    display: grid;
+    grid-template-columns: 45px 1fr 35px;
+
+    gap: 18px;
+    align-items: center;
+
+    padding: 24px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+
+.ruta-number {
+    font-family: var(--serif);
+    font-size: 25px;
+
+    color: #e4c994;
+}
+
+
+.ruta-item .event-date {
+    color: #e4c994;
+}
+
+
+.ruta-item h3 {
+    margin: 6px 0;
+
+    font-family: var(--serif);
+    font-size: 21px;
+    font-weight: 500;
+}
+
+
+.ruta-item p {
+    color: rgba(255, 255, 255, 0.7);
+
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+.ruta-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+
+    transition: background 0.25s ease;
+}
+
+
+.ruta-item:hover .ruta-arrow {
+    background: var(--gold);
+    color: var(--burgundy-dark);
+}
+
+
+/* PLANIFICA TU VISITA */
+
+.turismo-planifica {
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+
+.planifica-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+.planifica-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-height: 300px;
+    padding: 30px 25px;
+
+    background: white;
+    border: 1px solid var(--border);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+.planifica-card:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--gold);
+
+    box-shadow: 0 15px 40px rgba(50, 35, 25, 0.06);
+}
+
+
+.planifica-card h3 {
+    margin-bottom: 12px;
+
+    font-family: var(--serif);
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+
+.planifica-card p {
+    margin-bottom: 22px;
+
+    color: var(--muted);
+
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+.planifica-card > a {
+    margin-top: auto;
+
+    color: var(--burgundy);
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+
+.planifica-card > a:hover {
+    text-decoration: underline;
+}
+
+
+.turismo-notice {
+    margin-top: 25px;
+
+    color: var(--muted);
+
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+
+/* BANNER FINAL */
+
+.turismo-final {
+    position: relative;
+
+    min-height: 430px;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Toledo_Espa%C3%B1a.JPG?width=2000");
+
+    background-position: center;
+    background-size: cover;
+
+    color: white;
+}
+
+
+.turismo-final-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(43, 24, 27, 0.88),
+        rgba(43, 24, 27, 0.25)
+    );
+}
+
+
+.turismo-final-content {
+    position: relative;
+    z-index: 1;
+
+    width: min(var(--container), 88%);
+    margin: 0 auto;
+
+    padding: 65px 0;
+}
+
+
+.turismo-final-content h2 {
+    margin: 20px 0;
+
+    font-family: var(--serif);
+    font-size: clamp(37px, 4.5vw, 55px);
+
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+
+.turismo-final-content h2 em {
+    color: #e4c994;
+}
+
+
+.turismo-final-content p {
+    max-width: 440px;
+    margin-bottom: 25px;
+
+    color: rgba(255, 255, 255, 0.85);
+
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+
+    .turismo-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .turismo-card-main {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        height: 400px;
+    }
+
+    .turismo-card {
+        height: 340px;
+    }
+
+    .turismo-rutas {
+        gap: 40px;
+        padding-inline: 6%;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .turismo-hero {
+        min-height: 600px;
+        background-position: center;
+    }
+
+    .turismo-hero h1 {
+        font-size: clamp(43px, 11vw, 60px);
+        letter-spacing: -1.5px;
+    }
+
+    .turismo-hero-content {
+        padding: 65px 0;
+    }
+
+    .turismo-hero-content > p {
+        font-size: 13px;
+    }
+
+    .turismo-monumentos,
+    .turismo-lugares,
+    .turismo-planifica {
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+
+    .turismo-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .turismo-card,
+    .turismo-card-main {
+        grid-column: auto;
+        grid-row: auto;
+        height: 330px;
+    }
+
+    .turismo-rincones {
+        grid-template-columns: 1fr;
+    }
+
+    .rincones-image {
+        min-height: 320px;
+        height: 320px;
+    }
+
+    .rincones-content {
+        padding: 55px 7%;
+    }
+
+    .rincones-content h2 {
+        font-size: 40px;
+    }
+
+    .lugares-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .lugar-image {
+        height: 240px;
+    }
+
+    .turismo-rutas {
+        grid-template-columns: 1fr;
+        gap: 35px;
+
+        padding: 75px 7%;
+    }
+
+    .ruta-item {
+        grid-template-columns: 35px 1fr 30px;
+        gap: 12px;
+    }
+
+    .ruta-item h3 {
+        font-size: 19px;
+    }
+
+    .planifica-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .planifica-card {
+        min-height: 260px;
+    }
+
+    .turismo-final {
+        min-height: 390px;
+    }
+
+    .turismo-final-content h2 {
+        font-size: 40px;
+    }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .turismo-card img,
+    .lugar-card,
+    .lugar-image img,
+    .planifica-card,
+    .rincones-image img {
+        transition: none;
+    }
+
+}
